@@ -1,6 +1,6 @@
 # make.fun boost entry
 
-This repository is an entry for the make.fun boost-x-daily bounty on make.fun.
+This repository is an entry for the make.fun boost-x-daily bounty on [make.fun](https://make.fun).
 
 ## Posts
 
@@ -10,6 +10,8 @@ This repository is an entry for the make.fun boost-x-daily bounty on make.fun.
 - https://x.com/lxshjidysh99743/status/2135999274844631117 — makefun-noodle-lotus-quiver
 
 ## Bounty
+
+[make.fun bounty](https://make.fun/bounty/boost-x-daily-20261223-2000)
 
 https://make.fun/bounty/boost-x-daily-20261223-2000
 
